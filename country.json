@@ -1,0 +1,559 @@
+{
+  "name": "Uganda",
+  "slug": "uganda",
+  "iso2": "UG",
+  "accent": "#FCDC04",
+  "capital": "Kampala",
+  "officialName": "Republic of Uganda",
+  "tagline": "Kampala cabinet under President Museveni",
+  "population": "≈47 million",
+  "departmentsOnline": 9,
+  "languages": [
+    "English",
+    "Swahili"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Follows the Kampala cabinet under President Museveni and Prime Minister Nabbanja",
+    "Uses regions, districts and counties",
+    "Names NIRA identity, UNEB and Mulago"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "internal",
+    "foreign",
+    "justice"
+  ],
+  "nationalFocus": "Mulago and district hospitals, UNEB examinations, and national identification.",
+  "geo": {
+    "levels": [
+      "Region",
+      "District",
+      "County"
+    ],
+    "regions": [
+      {
+        "name": "Central Region",
+        "districts": [
+          {
+            "name": "Kampala",
+            "areas": [
+              "Kampala Central",
+              "Kawempe"
+            ]
+          },
+          {
+            "name": "Wakiso",
+            "areas": [
+              "Entebbe",
+              "Nansana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eastern Region",
+        "districts": [
+          {
+            "name": "Mbale",
+            "areas": [
+              "Mbale"
+            ]
+          },
+          {
+            "name": "Jinja",
+            "areas": [
+              "Jinja"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northern Region",
+        "districts": [
+          {
+            "name": "Gulu",
+            "areas": [
+              "Gulu"
+            ]
+          },
+          {
+            "name": "Lira",
+            "areas": [
+              "Lira"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Western Region",
+        "districts": [
+          {
+            "name": "Mbarara",
+            "areas": [
+              "Mbarara"
+            ]
+          },
+          {
+            "name": "Kasese",
+            "areas": [
+              "Kasese"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and the effective head of government. The prime minister chairs cabinet business under the president.",
+  "executive": "Checked 2 December 2026: Yoweri Museveni is president of Uganda. Robinah Nabbanja is prime minister and chairs the cabinet under the president.",
+  "repoDescription": "Citizen desk for Uganda following the Kampala cabinet under President Yoweri Museveni and Prime Minister Robinah Nabbanja, including health and education. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.statehouse.go.ug/",
+    "https://www.health.go.ug/",
+    "https://www.education.go.ug/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry runs Mulago National Referral Hospital, district hospitals and public-health programmes.",
+      "services": [
+        {
+          "name": "Mulago referral",
+          "description": "Mulago referral is handled by Ministry of Health for a resident of Uganda."
+        },
+        {
+          "name": "District hospital card",
+          "description": "District hospital card is handled by Ministry of Health for a resident of Uganda."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Health for a resident of Uganda."
+        }
+      ],
+      "commonIssues": [
+        "Mulago referral does not show the applicant in Uganda",
+        "District hospital card was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start Mulago referral only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for District hospital card; local counters in Uganda ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Mulago referral",
+          "steps": [
+            {
+              "title": "Confirm Mulago referral",
+              "body": "Check that Ministry of Health is the body that accepts Mulago referral for a resident of Uganda, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Mulago referral. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Mulago referral and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Sports",
+      "icon": "GraduationCap",
+      "description": "Education and sports cover UNEB examinations, schools and public universities' policy.",
+      "services": [
+        {
+          "name": "UNEB result",
+          "description": "UNEB result is handled by Ministry of Education and Sports for a resident of Uganda."
+        },
+        {
+          "name": "School placement",
+          "description": "School placement is handled by Ministry of Education and Sports for a resident of Uganda."
+        },
+        {
+          "name": "University admission pointer",
+          "description": "University admission pointer is handled by Ministry of Education and Sports for a resident of Uganda."
+        }
+      ],
+      "commonIssues": [
+        "UNEB result does not show the applicant in Uganda",
+        "School placement was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education and Sports record"
+      ],
+      "documentTips": [
+        "Start UNEB result only after the identity document matches the spelling held by Ministry of Education and Sports.",
+        "Keep the receipt for School placement; local counters in Uganda ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File UNEB result",
+          "steps": [
+            {
+              "title": "Confirm UNEB result",
+              "body": "Check that Ministry of Education and Sports is the body that accepts UNEB result for a resident of Uganda, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for UNEB result. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit UNEB result and save the reference number. Use it if you later ask about University admission pointer."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance, Planning and Economic Development",
+      "icon": "Banknote",
+      "description": "Finance covers the budget, the Uganda Revenue Authority and customs. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "URA TIN certificate",
+          "description": "URA TIN certificate is handled by Ministry of Finance, Planning and Economic Development for a resident of Uganda."
+        },
+        {
+          "name": "Income-tax filing",
+          "description": "Income-tax filing is handled by Ministry of Finance, Planning and Economic Development for a resident of Uganda."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance, Planning and Economic Development for a resident of Uganda."
+        }
+      ],
+      "commonIssues": [
+        "URA TIN certificate does not show the applicant in Uganda",
+        "Income-tax filing was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance, Planning and Economic Development record"
+      ],
+      "documentTips": [
+        "Start URA TIN certificate only after the identity document matches the spelling held by Ministry of Finance, Planning and Economic Development.",
+        "Keep the receipt for Income-tax filing; local counters in Uganda ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File URA TIN certificate",
+          "steps": [
+            {
+              "title": "Confirm URA TIN certificate",
+              "body": "Check that Ministry of Finance, Planning and Economic Development is the body that accepts URA TIN certificate for a resident of Uganda, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for URA TIN certificate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit URA TIN certificate and save the reference number. Use it if you later ask about Customs declaration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Shield",
+      "description": "Internal affairs covers the police, immigration and the National Identification and Registration Authority.",
+      "services": [
+        {
+          "name": "NIN registration",
+          "description": "NIN registration is handled by Ministry of Internal Affairs for a resident of Uganda."
+        },
+        {
+          "name": "Passport at immigration",
+          "description": "Passport at immigration is handled by Ministry of Internal Affairs for a resident of Uganda."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of Internal Affairs for a resident of Uganda."
+        }
+      ],
+      "commonIssues": [
+        "NIN registration does not show the applicant in Uganda",
+        "Passport at immigration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Internal Affairs record"
+      ],
+      "documentTips": [
+        "Start NIN registration only after the identity document matches the spelling held by Ministry of Internal Affairs.",
+        "Keep the receipt for Passport at immigration; local counters in Uganda ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NIN registration",
+          "steps": [
+            {
+              "title": "Confirm NIN registration",
+              "body": "Check that Ministry of Internal Affairs is the body that accepts NIN registration for a resident of Uganda, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for NIN registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit NIN registration and save the reference number. Use it if you later ask about Police report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs missions and consular help. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs for a resident of Uganda."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Affairs for a resident of Uganda."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Foreign Affairs for a resident of Uganda."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Uganda",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Document legalisation; local counters in Uganda ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Consular assistance for a resident of Uganda, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice and Constitutional Affairs",
+      "icon": "Scale",
+      "description": "Justice covers the attorney general, civil litigation and legal aid pointers. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Attorney general enquiry",
+          "description": "Attorney general enquiry is handled by Ministry of Justice and Constitutional Affairs for a resident of Uganda."
+        },
+        {
+          "name": "Legal aid pointer",
+          "description": "Legal aid pointer is handled by Ministry of Justice and Constitutional Affairs for a resident of Uganda."
+        },
+        {
+          "name": "Gazette notice",
+          "description": "Gazette notice is handled by Ministry of Justice and Constitutional Affairs for a resident of Uganda."
+        }
+      ],
+      "commonIssues": [
+        "Attorney general enquiry does not show the applicant in Uganda",
+        "Legal aid pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice and Constitutional Affairs record"
+      ],
+      "documentTips": [
+        "Start Attorney general enquiry only after the identity document matches the spelling held by Ministry of Justice and Constitutional Affairs.",
+        "Keep the receipt for Legal aid pointer; local counters in Uganda ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Attorney general enquiry",
+          "steps": [
+            {
+              "title": "Confirm Attorney general enquiry",
+              "body": "Check that Ministry of Justice and Constitutional Affairs is the body that accepts Attorney general enquiry for a resident of Uganda, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Attorney general enquiry. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Attorney general enquiry and save the reference number. Use it if you later ask about Gazette notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Animal Industry and Fisheries",
+      "icon": "Wheat",
+      "description": "Agriculture, animal industry and fisheries are one ministry. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is handled by Ministry of Agriculture, Animal Industry and Fisheries for a resident of Uganda."
+        },
+        {
+          "name": "Animal movement permit",
+          "description": "Animal movement permit is handled by Ministry of Agriculture, Animal Industry and Fisheries for a resident of Uganda."
+        },
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is handled by Ministry of Agriculture, Animal Industry and Fisheries for a resident of Uganda."
+        }
+      ],
+      "commonIssues": [
+        "Farmer registration does not show the applicant in Uganda",
+        "Animal movement permit was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture, Animal Industry and Fisheries record"
+      ],
+      "documentTips": [
+        "Start Farmer registration only after the identity document matches the spelling held by Ministry of Agriculture, Animal Industry and Fisheries.",
+        "Keep the receipt for Animal movement permit; local counters in Uganda ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm Farmer registration",
+              "body": "Check that Ministry of Agriculture, Animal Industry and Fisheries is the body that accepts Farmer registration for a resident of Uganda, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Farmer registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Farmer registration and save the reference number. Use it if you later ask about Fishing licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy and Mineral Development",
+      "icon": "Zap",
+      "description": "Energy and minerals cover electricity, oil and mining licences. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Electricity connection",
+          "description": "Electricity connection is handled by Ministry of Energy and Mineral Development for a resident of Uganda."
+        },
+        {
+          "name": "Mining licence",
+          "description": "Mining licence is handled by Ministry of Energy and Mineral Development for a resident of Uganda."
+        },
+        {
+          "name": "Oil project query",
+          "description": "Oil project query is handled by Ministry of Energy and Mineral Development for a resident of Uganda."
+        }
+      ],
+      "commonIssues": [
+        "Electricity connection does not show the applicant in Uganda",
+        "Mining licence was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Energy and Mineral Development record"
+      ],
+      "documentTips": [
+        "Start Electricity connection only after the identity document matches the spelling held by Ministry of Energy and Mineral Development.",
+        "Keep the receipt for Mining licence; local counters in Uganda ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity connection",
+          "steps": [
+            {
+              "title": "Confirm Electricity connection",
+              "body": "Check that Ministry of Energy and Mineral Development is the body that accepts Electricity connection for a resident of Uganda, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Electricity connection. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Electricity connection and save the reference number. Use it if you later ask about Oil project query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "works",
+      "name": "Ministry of Works and Transport",
+      "icon": "Bus",
+      "description": "Works and transport cover roads and the driving permit. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Driving permit",
+          "description": "Driving permit is handled by Ministry of Works and Transport for a resident of Uganda."
+        },
+        {
+          "name": "Road works notice",
+          "description": "Road works notice is handled by Ministry of Works and Transport for a resident of Uganda."
+        },
+        {
+          "name": "Vehicle registration book",
+          "description": "Vehicle registration book is handled by Ministry of Works and Transport for a resident of Uganda."
+        }
+      ],
+      "commonIssues": [
+        "Driving permit does not show the applicant in Uganda",
+        "Road works notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Works and Transport record"
+      ],
+      "documentTips": [
+        "Start Driving permit only after the identity document matches the spelling held by Ministry of Works and Transport.",
+        "Keep the receipt for Road works notice; local counters in Uganda ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving permit",
+          "steps": [
+            {
+              "title": "Confirm Driving permit",
+              "body": "Check that Ministry of Works and Transport is the body that accepts Driving permit for a resident of Uganda, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Driving permit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Driving permit and save the reference number. Use it if you later ask about Vehicle registration book."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
